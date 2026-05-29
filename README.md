@@ -311,15 +311,21 @@ Generates all 12 publication-quality figures with energetic color schemes, bold 
 If you use Marmara-Fusion in your research, please cite:
 
 ```bibtex
-@article{SalehAhmed2025MarmaraFusion,
-    title     = {Marmara-Fusion: A Physics-Guided Self-Supervised Multimodal {AI}
-                 Framework for Seismic Gap State Estimation Along the Main Marmara Fault},
-    author    = {Saleh Ahmed, Shaheen Mohammed and G{\"u}neyli, Hakan and Karakilcik, Hatice},
-    journal   = {Earth and Planetary Science Letters},
-    year      = {2025},
-    doi       = {10.xxxx/xxxxx},
-    url       = {https://github.com/shaheengeolo/Marmara-Fusion}
-}
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Marmara-Fusion: A Physics-Guided Self-Supervised Multimodal AI Framework for Seismic Gap State Estimation Along the Main Marmara Fault"
+authors:
+  - family-names: "Saleh Ahmed"
+    given-names: "Shaheen Mohammed"
+  - family-names: "Güneyli"
+    given-names: "Hakan"
+  - family-names: "Karakilcik"
+    given-names: "Hatice"
+year: 2025
+version: "v1.0.0"
+doi: "10.5281/zenodo.20450192"
+url: "https://github.com/shaheengeolo/Marmara-Multimodal-Seismic-AI"
+repository-code: "https://github.com/shaheengeolo/Marmara-Multimodal-Seismic-AI"
 ```
 
 ---
