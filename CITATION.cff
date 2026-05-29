@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: >-
+  Marmara-Fusion: A Physics-Guided Self-Supervised Multimodal AI Framework
+  for Seismic Gap State Estimation Along the Main Marmara Fault
+message: >-
+  If you use this software, please cite it using the metadata from this file.
+type: software
+authors:
+  - given-names: Shaheen Mohammed
+    family-names: Saleh Ahmed
+    email: shaheengeolo@gmail.com
+    affiliation: >-
+      Geology Department, College of Science, Kirkuk University, Iraq;
+      Geology Department, Faculty of Engineering, Çukurova University, Turkey
+    orcid: ''
+  - given-names: Hakan
+    family-names: Güneyli
+    email: hguneyli@cukurova.edu.tr
+    affiliation: >-
+      Geology Department, Faculty of Engineering, Çukurova University, Turkey
+  - given-names: Hatice
+    family-names: Karakilcik
+    email: hkilcik@cu.edu.tr
+    affiliation: >-
+      Geology Department, Faculty of Engineering, Çukurova University, Turkey
+repository-code: 'https://github.com/shaheengeolo/Marmara-Fusion'
+url: 'https://github.com/shaheengeolo/Marmara-Fusion'
+keywords:
+  - seismic gap
+  - multimodal AI
+  - physics-guided machine learning
+  - Main Marmara Fault
+  - self-supervised learning
+  - seismic hazard
+  - North Anatolian Fault
+license: MIT
+date-released: '2025-01-01'

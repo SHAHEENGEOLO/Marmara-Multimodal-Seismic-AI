@@ -1,0 +1,16 @@
+# Marmara-Fusion — Python dependencies
+# Install with:  pip install -r requirements.txt
+#
+# Core (required)
+numpy
+pandas
+geopandas
+scikit-learn
+scipy
+matplotlib
+openpyxl          # lets pandas read the .xlsx database
+#
+# Optional — two extra benchmark models. The code runs fine without them
+# (those rows are simply skipped in the comparison table).
+xgboost
+lightgbm
